@@ -1,2 +1,0 @@
-# WIN-DateModifier-Series
-Welcome!
